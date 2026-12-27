@@ -1,7 +1,7 @@
 # SOC L1 Alert Triage
 
 <p align = "left"> </p>
-🔸An alert is a core concept for any Security Operation Center (SOC) team, and knowing to handle it properly ultimately decides wither a security breach is detected and prevented, or missed and devastating.
+🔸An alert is a core concept for any Security Operation Center (SOC) team, and knowing to handle it properly ultimately decides wether a security breach is detected and prevented, or missed and devastating.
 
 </p>
 
@@ -35,8 +35,23 @@
 |**Alert Description** | 🔸 The logic of the alert generating rule |
 |**Alert Fields**. Provide SOC analysts comments and values on which the alert was triggered | 🔸 Affected Hostname <br> 🔸 Entered Command-line <br> 🔸 Depending on the alert
 
+## Alert Priotisation
 
+🔸 The process of deciding which to take and it is crucial to ensure timely detection of a threat, especially with many alerts in queue.
 
+| Picking the Right Alert | |
+|---|---|
+|**Filter the alerts** | Make sure you don't take the alert that other analysts have already reviewed, or already being investigated by one of your teammates. You should take new, **yet unseen and unresolved alerts**.
+|**Sort by severity** | Start with **critical alerts, then high, medium, and finally low**. |
+|**Sort by time** | Start with the **oldest alert** and end with the **newest ones**. | 
+
+## Alert Triage
+
+| | |
+|---|---|
+|**Initial Actions**| 📋 The initial steps are designed to ensure that you take **ownership** of the assigned alert and avoid interfering with alerts being handled by other analysts. Moving it to **In Progress**, and then familiarizing its name, description, and key indicators.
+|**Investigation** | 🔍 Understand the activity and properly analyze its legitimacy in SIEM or EDR logs <br> 1. **Understand who is under threat**, like the affected user, hostname, cloud, network, or website. <br> 2. **Note the action described in the alert**, like whether it was a suspicious login, malware, or phishing. <br> 3. **Review surrounding events**, looking for suspicious actions shortly after or before the alert. <br> 4. **Use threat intelligence platforms** or other available resources to verify your thoughts. |
+|**Final Actions** | Your decision here determine whether you found or missed the potential cyberattack. First, decide if the alert is malicious (True Positive) or not (False Positive).<br> Prepare your detailed comment explaining your analysis steps and verdict reasoning.
 
 
 
