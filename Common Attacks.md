@@ -1,4 +1,4 @@
-<h2> Common Attacks and Staying Safe </h2>
+<h2> ⚔️ Common Attacks </h2>
 
 <details>  <summary ><strong>✉️🪝Social Engineering: Phishing.</strong></summary> 
 
@@ -60,6 +60,8 @@
 
 </details>
 
+---
+
 <details><summary><strong>💻🔒 Ransomware </strong> </summary>
 
 🔸**Malware** can be defined as any software designed to perform malicious actions on behalf of an attacker. 
@@ -100,28 +102,93 @@
 
 </details>
 
+---
+
 <details> <summary><strong> 🔐 Passwords and Authentication </strong></summary>
 
 # What makes a Strong Password?
 
-🔸 A commonly used `pattern` us a name/location, followed by a year, followed by an exclamation mark. For example: `Gaereth2012!`
+🔸 A commonly used `pattern` use a name/location, followed by a year, followed by an exclamation mark. For example: `Gaereth2012!`
 
+🔸 By using a `passphrase` rather than a traditional password, the password is significantly longer while still retaining some of the more complex elements. 
 
+📌 Current best practices lean more towards length than complexity. For example: Vim_is_obviously_thebest_texteditor.
 
+# What makes a Weak Password?
 
+🔸 A password is weak if it relies on personal details, short length, or reuse across multiple accounts—even if it meets standard complexity rules (like mixing uppercase letters, numbers, and symbols). 
 
+Example: `Gareth2012!`
 
+# Password Attacks
 
-
-
+|Local Attacks (Offline)|Remote Attacks (Online)|
+|---|---|
+| **Brute Force**: Testing every possible `random character` combination until one `matches` the stolen hash.| **Online Brute Force**: `Repeatedly guessing` passwords for known usernames directly on the `login page`.|
+|**Dictionary Attacks**: Testing a pre-made list (wordlist) of common passwords. | **Credential Stuffing**: Taking leaked `username-and-password` pair from one `data breach` and testing them on other websites to `exploit password reuse`. |
+|**Hybrid Attack**: Taking a wordlist and modify words, like changing `password` to `P@ssword1` ||
 
 
   
 </details>
 
+---
+
+<h2>🛡️ Staying Safe</h2>
+
+<details> <summary><strong>🛡️🔑 Multi-Factor Authentication and Password Managers</strong></summary>
+
+# Multi-Factor Authentication (MFA)
+
+🔸`MFA` is a term used to describe any authentication process where you need more than one thing to login. 
+
+## There are three main factors implementing MFA:
+
+|||
+|---|---|
+|**Something you have**| A `smart card`, your bank asking to insert your card and enter PIN before allowing access - this is the same principle|
+|**Something you know**| A password|
+|**Something you are** | `Biometric data` such as fingerprint |
+
+# Password Managers and Generating Strong Passwords
+
+🔸 `Password managers` provide a safe space to store your passwords. They store passwords in **vaults**: encrypted storage either locally on your own device, or as an online service.
+
+🔸These vaults are accessed using a `master password` - the only password you need to remember - or biometric data.
+
+📌 Some common password managers include:<br> 🔸`1Password`<br>🔸LastPass<br>🔸`KeePass`<br>🔸Bitwarden
 
 
+</details>
 
+---
+
+<details> <summary><strong>🛡️🏘️ Public Network Safety </strong></summary>
+
+# The Problem 
+
+🔸 Public Wi-Fi, while incredibly handy, also gives an attacker ideal opportunities to attack other users device or simply intercept and record traffic to steal sensitive information.
+
+# The Solution
+
+🔸 `V`irtual `P`rivate `N`etwork (VPNs) encrypt all traffic leaving and re-entering your machine, rendering any interception techniques useless as the intercepted data will simply look gibberish.
+
+⚠️ **Free** VPNs tend not to provide the best security and often `harvest` your **data** themselves to make a `profit`.
+
+# Website Connectivity Security
+
+🔸 Websites should always use encrypted connection (HTTPS) so attackers cannot spy on or alter your data. Most Browsers is represented by a `padlock` to the left of the `search bar`.
+
+<p align="center">
+  <img width="268" height="38" alt="image" src="https://github.com/user-attachments/assets/6473add0-199a-46eb-b9d0-10884fa70545" />
+
+</p>
+
+📌 **Note**: The presence of the `padlock` indicates that the `connection` is secure; it does **not** guarantee that the website itself is `safe`.
+
+📌 In other words: if the icon is anything other than a regular padlock, **do not trust that connection is secure**.
+  
+</details>
 
 
 
