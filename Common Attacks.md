@@ -72,7 +72,7 @@
 
 # Ransomware
 
-🔸A specialized class of malware: `ransomware` us used to infect as many system as possible, `encrypting` the data on the devices and holding it to `ransom`.
+🔸A specialized class of malware: `ransomware` is used to infect as many system as possible, `encrypting` the data on the devices and holding it to `ransom`.
 
 📌 The goal of a ransomware attack is make data inaccessible as possible by encrypting it with a key known only to the attacker.
 
