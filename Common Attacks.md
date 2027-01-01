@@ -190,6 +190,8 @@ Example: `Gareth2012!`
   
 </details>
 
+---
+
 <details> <summary><strong>:☁️🔄 Backup</strong></summary>
 
 🔸Backups are arguably the single most important defensive measure you can take to protect your data. There are also many software solutions available to help automate backups and take the pain out of restoration.
@@ -205,6 +207,7 @@ Example: `Gareth2012!`
   
 </details>
 
+---
 
 <details> <summary><strong>💻🔄 Update and Patches</strong></summary>
 
