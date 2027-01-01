@@ -37,7 +37,7 @@
 
 🔸 The best way to identify a phishing email is simply keep your eyes open and look for anything suspicious.
 
-📍 Domain name for malicious site will usually be similar (**but never idnetical**) to the domain used by the legitimate website. 
+📍 Domain name for malicious site will usually be similar (**but never idenetical**) to the domain used by the legitimate website. 
 
 |||
 |---|---|
