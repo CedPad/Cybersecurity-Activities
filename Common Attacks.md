@@ -190,6 +190,56 @@ Example: `Gareth2012!`
   
 </details>
 
+<details> <summary><strong>:☁️🔄 Backup</strong></summary>
+
+🔸Backups are arguably the single most important defensive measure you can take to protect your data. There are also many software solutions available to help automate backups and take the pain out of restoration.
+
+# The Golden 3,2,1 Rule
+
+|||
+|---|---|
+| 3️📄 | You should always keep at least `three` **up-to-date** copies of your data; this can include the original copy. |
+|2️ 💾 | Backups should be stored on at least `two` **different storage mediums**; for example: a cloud backup and a USB device.|
+|1 ☁️ | One (or more) backups should be stored `"off-site"`. Cloud services such as Google Drive are ideal for personal use in this regard. |
+
+  
+</details>
+
+
+<details> <summary><strong>💻🔄 Update and Patches</strong></summary>
+
+# Software Updates
+
+🔸 Updates are an essential parts of a software development lifecycle; they allow developers to add new features, fix bugs and otherwise simply alter aspects of the product. 
+
+🩹 Developers usually release special updates called `patches` that contain a **fix for a vulnerability** on the security issue.
+
+🗒️ A software patch is an official, permanent fix released by the vendor to resolve a specific bug or security vulnerability in existing code.
+
+
+# Antivirus Updates
+
+📌 When new malware is discovered, it gets sent around antivirus vendors who generate a `signature` that identifies this particular piece of malicious software. These signatures are then distributed to every device on the planet that uses the antivirus software, ensuring that your installed antivirus solution is `kept up-to-date` on all the latest (known) malware.
+
+🗒️ if the antivirus wants to update, let it!
+
+</details>
+
+---
+
+<h2> ℹ️ Conclusion</h2>
+
+🗒️ To conclude: there are many different options for a malicious attacker to target both individuals and sweeping groups; however, there are remediations for every attack. 
+
+
+
+
+
+
+
+
+
+
 
 
 
