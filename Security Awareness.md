@@ -2,6 +2,8 @@
 
 <details> <summary><strong> 🎓🛡️ Why Security Awareness is essential</strong></summary>
 
+---
+
 📌 Nowadays, remote working is common in many organizations, and many will spend most of their time working on their personal computers, which increases the risk of being a primary target for cyber security attacks.
 
 Based on Proofpoint's study: https://www.proofpoint.com/us/threat-reference/security-awareness-training
