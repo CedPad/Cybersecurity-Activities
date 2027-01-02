@@ -18,6 +18,7 @@
 
 🗒️ Use Zero Logon to bypass authentication on the Domain Controller's Machine Account ▶️ Run `Secretdump.py` to dump credentials ▶️ Crack/Pass Domain Admin Hashes ▶️ Goal?? ▶️Profit
 
+# Analyzing the MS-NRPC Logon Process
 
   
 </details>
